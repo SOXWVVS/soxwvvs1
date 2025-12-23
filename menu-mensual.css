@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #f5efe9, #ebe4f2);
+    color: #4a4a4a;
+}
+
+.btn-volver {
+    margin: 25px;
+    display: inline-block;
+    padding: 12px 22px;
+    text-decoration: none;
+    background: #ffffffc9;
+    border-radius: 25px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+}
+
+/* CONTENEDOR */
+.contenedor {
+    max-width: 1400px;
+    margin: auto;
+    padding: 20px;
+    display: grid;
+    gap: 50px;
+}
+
+/* BLOQUES */
+.bloque {
+    border-radius: 35px;
+    padding: 30px;
+    box-shadow: 0 12px 20px rgba(0,0,0,0.08);
+}
+
+.bloque h2 {
+    margin-top: 0;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* CALENDARIO */
+.calendario {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 18px;
+}
+
+.dia {
+    text-align: center;
+    font-weight: 600;
+    padding: 12px 0;
+    border-radius: 15px;
+    background-color: rgba(255,255,255,0.7);
+}
+
+/* CELDAS */
+.calendario div[contenteditable="true"] {
+    min-height: 90px;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: rgba(255,255,255,0.85);
+    outline: none;
+}
+
+/* COLORES */
+.desayuno { background: linear-gradient(135deg, #fff4d9, #ffe9b8); }
+.almuerzo { background: linear-gradient(135deg, #e6f6ea, #d0edd9); }
+.once     { background: linear-gradient(135deg, #f6e6da, #efd2c2); }
+.snack    { background: linear-gradient(135deg, #e6ecff, #d5dcf5); }
+
+@media (max-width: 1024px) {
+
+    .contenedor,
+    .contenedor-menu,
+    .menu-contenedor {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Celulares */
+@media (max-width: 600px) {
+
+    .contenedor,
+    .contenedor-menu,
+    .menu-contenedor {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    body {
+        padding: 0 10px;
+    }
+
+}

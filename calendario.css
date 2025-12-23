@@ -1,0 +1,91 @@
+body {
+    margin: 0;
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #f4efe9, #e8eef4);
+    color: #4a4a4a;
+}
+
+/* BOTÓN VOLVER */
+.btn-volver {
+    margin: 25px;
+    display: inline-block;
+    padding: 12px 22px;
+    text-decoration: none;
+    background: #ffffffcc;
+    border-radius: 25px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+}
+
+/* CONTENEDOR */
+.contenedor-calendario {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* MES */
+.mes {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.mes h1 {
+    margin: 0;
+    font-weight: 500;
+}
+
+.mes p {
+    margin-top: 8px;
+    font-size: 0.95rem;
+}
+
+.mes [contenteditable="true"] {
+    outline: none;
+}
+
+/* CALENDARIO */
+.calendario {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 18px;
+}
+
+/* DÍAS */
+.nombre {
+    text-align: center;
+    font-weight: 600;
+    padding: 12px 0;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.7);
+}
+
+/* CELDAS */
+.celda {
+    min-height: 110px;
+    padding: 12px;
+    border-radius: 22px;
+    background: rgba(255,255,255,0.85);
+    outline: none;
+    box-shadow: 0 8px 14px rgba(0,0,0,0.06);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .calendario {
+        gap: 12px;
+    }
+
+    .celda {
+        min-height: 90px;
+    }
+}
+
+@media (max-width: 600px) {
+    .contenedor-calendario {
+        overflow-x: auto;
+    }
+
+    .calendario {
+        min-width: 700px;
+    }
+}
